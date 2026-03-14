@@ -331,3 +331,4 @@ The implementation favors static clarity and visual matching over a heavy design
 ## Summary
 
 This project is a React + Vite frontend application with a TipTap-powered block editor and a custom dashboard UI. The framework choice is appropriate because React makes it easy to build reusable interactive UI components, while Vite keeps development and build performance fast. TipTap extends the project beyond a simple form-based UI by enabling a structured, block-oriented editing experience.
+# sample
